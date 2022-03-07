@@ -1,144 +1,33 @@
-## {
-    margin: 0;
-    padding: 0;
-}
+<h1>Conversor de Moeda</h1>
+            <p>Aula 1</p>
+        </div>
+        <div>
+            <form onsubmit="getMoeda()" method="dialog">
+                <div id='selec'>Você precisa selecionar as moedas</div>
+                <div>
+                    <input for='de' required value="1" id='moedainput' type="number" name="" min="1" step="any" id="">
+                    <select name="moeda" id="de" onchange="changeMoeda()">
+                        <option value="select" selected>Selecione</option>
+                        <option value="USD">Dólar Americano</option>
+                        <option value="BRL">Real Brasileiro</option>
+                        <option value="EUR">EUR</option>
+                    </select>
+                </div>
+                <div>
+                    <span id='spanpara'>para</span>
+                    <select name="moeda" id="para" onchange="changeMoeda()">
+                        <option value="select" selected>Selecione</option>
+                        <option value="USD">Dólar Americano</option>
+                        <option value="BRL">Real Brasileiro</option>
+                        <option value="EUR">Euro</option>
+                    </select>
+                </div>
+                <input type="submit" value="Calcular" id='calcular'>
+            </form>
+        </div>
+        <div id='res'>
+        </div>
+        <script src="index.js"></script>
+</body>
 
-body {
-    background: linear-gradient(35deg, #8e2de2, #4a00e0);
-    background-repeat: no-repeat;
-    min-height: 100vh;
-    min-width: 100vw;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    font-family: sans-serif;
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    background-color: rgba(255, 255, 255, 0.986);
-    color: black;
-    border-radius: 10px;
-    padding: 10px;
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7);
-    font-size: 20px;
-    align-items: center;
-    justify-content: center;
-}
-
-*header h1 {
-    text-align: center;
-    font-size: 40px;
-    user-select: none;
-}
-
-#header p {
-    text-align: right;
-    user-select: none;
-}
-
-#selec {
-    visibility: hidden;
-    background-color: red;
-    color: white;
-}
-
-div {
-    padding: 3px;
-}
-
-.alura-logo {
-    width: 40px;
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    user-select: none;
-}
-page-logo {
-    width: 200px;
-    user-select: none;
-    pointer-events: none;
-}
-
-#moedainput {
-    outline: none;
-    font-size: 0.9rem;
-    color: rgba(0, 0, 0, 0.7);
-    width: 20%;
-    user-select: none;
-    padding: 3px;
-    position: relative;
-    left: 40px;
-}
-
-#de {
-    position: relative;
-    left: 40px;
-}
-
-#spanpara {
-    position: relative;
-    right: 20px;
-}
-calcular {
-    margin-top: 5px;
-    width: 100%;
-    height: 40px;
-    cursor: pointer;
-    font-size: 20px;
-    color: white;
-    border-radius: 5px;
-    background: linear-gradient(to left, #ce13f3, #6103f8);
-    transition: all 0.3s ease;
-}
-
-#calcular:hover {
-    letter-spacing: 0.5px;
-    background: linear-gradient(to right, #a574f5, #ce13f3);
-}
-
-#res {
-    visibility: hidden;
-    background-color: white;
-    color: black;
-    border-radius: 5px;
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7);
-    text-align: center;
-    position: relative;
-    top: 20px;
-}
-form select {
-    padding: 10px 20px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-}
-
-#cal-media {
-    color: white;
-    width: 40px;
-    position: absolute;
-    top: 10px;
-    right: 200px;
-    user-select: none;
-}
-
-#conv-graus {
-    color: white;
-    width: 40px;
-    position: absolute;
-    top: 10px;
-    right: 300px;
-    user-select: none;
-}
-
-#conv-moeda {
-    color: white;
-    width: 40px;
-    position: absolute;
-    top: 10px;
-    right: 400px;
-    user-select: none;
-    visibility: hidden;
-}
+</html>
